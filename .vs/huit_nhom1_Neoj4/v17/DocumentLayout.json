@@ -1,0 +1,182 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|d:\\1luudulieusv\\~mainhathuy\\huit_nhom1_neoj4\\dashbroad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:dashbroad.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\create_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:create_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_node.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\database\\neo4jconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:database\\neo4jconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_node.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_node.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_relationship.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_relationship.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\crud_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{145B48BA-D333-452C-ABB9-EC957EB2E642}|huit_nhom1_Neoj4.csproj|solutionrelative:crud_relationship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DashBroad.cs [Design]",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\DashBroad.cs",
+              "RelativeDocumentMoniker": "DashBroad.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\DashBroad.cs [Design]",
+              "RelativeToolTip": "DashBroad.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T07:26:29.776Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Neo4jConnection.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Database\\Neo4jConnection.cs",
+              "RelativeDocumentMoniker": "Database\\Neo4jConnection.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Database\\Neo4jConnection.cs",
+              "RelativeToolTip": "Database\\Neo4jConnection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T07:37:07.751Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create_Relationship.cs [Design]",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Create_Relationship.cs",
+              "RelativeDocumentMoniker": "Create_Relationship.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Create_Relationship.cs [Design]",
+              "RelativeToolTip": "Create_Relationship.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T07:06:39.027Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CRUD_NODE.cs [Design]",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.cs",
+              "RelativeDocumentMoniker": "CRUD_NODE.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.cs [Design]",
+              "RelativeToolTip": "CRUD_NODE.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T05:53:45.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CRUD_Relationship.cs [Design]",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.cs",
+              "RelativeDocumentMoniker": "CRUD_Relationship.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.cs [Design]",
+              "RelativeToolTip": "CRUD_Relationship.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T06:41:38.052Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAswBQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T06:38:56.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CRUD_NODE.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.cs",
+              "RelativeDocumentMoniker": "CRUD_NODE.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.cs",
+              "RelativeToolTip": "CRUD_NODE.cs",
+              "ViewState": "AgIAAIcDAAAAAAAAAAAswJgDAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T08:00:05.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CRUD_Relationship.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.cs",
+              "RelativeDocumentMoniker": "CRUD_Relationship.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.cs",
+              "RelativeToolTip": "CRUD_Relationship.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T06:42:19.413Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CRUD_Relationship.Designer.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.Designer.cs",
+              "RelativeDocumentMoniker": "CRUD_Relationship.Designer.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_Relationship.Designer.cs",
+              "RelativeToolTip": "CRUD_Relationship.Designer.cs",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAuwO8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T06:42:28.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CRUD_NODE.Designer.cs",
+              "DocumentMoniker": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.Designer.cs",
+              "RelativeDocumentMoniker": "CRUD_NODE.Designer.cs",
+              "ToolTip": "D:\\1LuuDuLieuSV\\~MaiNhatHuy\\huit_nhom1_Neoj4\\CRUD_NODE.Designer.cs",
+              "RelativeToolTip": "CRUD_NODE.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-29T06:39:06.392Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
